@@ -1,3 +1,38 @@
+## 0.0.6
+Added `addView:` to add custom widget inside dialog.
+```diff
+
++ addView:
+
+```
+
+## 0.0.5+1
+
+```diff
+
++ rootNavigator:
+
+```
+
+
+## 0.0.5
+
+Added `changeAlertType()` function to change current dialog type.
+```diff
++ changeAlertType()
+
+```
+
+## 0.0.4+1
+
+```diff
++ dismissOnTouchOutside:
++ .show()
++ .dismiss()
+
+```
+
+
 ## 0.0.4
 
 ### Added
@@ -7,6 +42,7 @@
 + confirmPressEvent:
 + cancelPressEvent:
 ```
+
 
 ## 0.0.3+1
 
