@@ -1,3 +1,8 @@
+## 0.0.7
+- Added `animationLoop:` to play animations in a loop
+- Performance Improvement
+- Bug Fixes
+
 ## 0.0.6
 Added `addView:` to add custom widget inside dialog.
 ```diff
