@@ -1,5 +1,8 @@
 ## 0.0.7
 - Added `animationLoop:` to play animations in a loop
+```diff
++ animationLoop:
+```
 - Performance Improvement
 - Bug Fixes
 
